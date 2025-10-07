@@ -1,0 +1,4 @@
+error: db down
+warn: retrying
+info: started ok
+ERROR: timeout
